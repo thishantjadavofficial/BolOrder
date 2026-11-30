@@ -1,6 +1,6 @@
-# BolOrder — Voice-First B2B Order Counter
+# BolOrder — Voice-First B2B,B2C Order Counter
 
-BolOrder is a voice-first B2B order capture, verification, and Staff Work Slip web application for Indian wholesalers, distributors, and local workshops. Orders live natively in BolOrder's customizable SQLite order table—zero external CRM dependencies and zero login walls.
+BolOrder is a voice-first B2B,B2C order capture, verification, and Staff Work Slip web application for Indian wholesalers, distributors, and local workshops. Orders live natively in BolOrder's customizable SQLite order table—zero external CRM dependencies and zero login walls.
 
 ## Quick Start
 
