@@ -1,0 +1,18 @@
+services:
+  bolorder:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./data:/app/data
+    environment:
+      - PORT=3000
+      - BOLORDER_DB_PATH=/app/data/bolorder.db
+      - BOLORDER_STATIC_DIR=/app/frontend/dist
+      - WISPR_API_KEY=${WISPR_API_KEY:-}
+      - WISPR_API_URL=${WISPR_API_URL:-https://platform-api.wisprflow.ai/api/v1/dash/api}
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+      - GEMINI_MODEL=${GEMINI_MODEL:-gemini-3.5-flash-lite}
+    restart: unless-stopped
